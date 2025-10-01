@@ -1,0 +1,27 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+    margin: 0;
+}
+
+input {
+    width: 235px;
+}
+
+h3 {
+    margin-top: 50px;
+    font-size: 25px !important;
+}
+
+label {
+    color: deepskyblue;
+}
+
+canvas {
+    border: 3px solid deepskyblue;
+    border-radius: 15px;
+    margin-top: 50px;
+    margin-left: 27%;
+    left: 500px;
+}
+

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filtro de Foto</title>
+    <link rel="shortcut icon" href="fitrodecor.png" type="image/png">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.0.0/p5.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h3 class="btn btn-primary">Introdução a P5.js = Filtro em Imagem</h3>;
+        <hr>
+        <label>Cor do filtro (digite a cor em inglês): </label>
+        <input type="text" id="color_name" placeholder="Digite aqui a cor desejada em inglês">
+        <br><br>
+        <button onclick="filter_tint()" class="btn btn-warning">Aplicar Filtros</button>
+        <br><br>
+        <button onclick="take_snapshot()" class="btn btn-success">Tirar Foto</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
